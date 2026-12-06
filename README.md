@@ -25,7 +25,7 @@
   <a href="#stack">Стек</a> &nbsp;·&nbsp;
   <a href="#projects">Проекты</a> &nbsp;·&nbsp;
   <a href="#analytics">Статистика</a> &nbsp;·&nbsp;
-  <a href="#roadmap">Roadmap</a> &nbsp;
+  <a href="#roadmap">Roadmap</a>
 </sub>
 
 </div>
@@ -53,7 +53,7 @@
   </tr>
   <tr>
     <td><b>Текущий фокус</b></td>
-    <td>ML-проекты, дипломная работа, мобильное приложение на Flutter</td>
+    <td>ML-проекты (AppSec / Quant), дипломная работа, cross-platform приложения на Flutter</td>
   </tr>
   <tr>
     <td><b>Развитие</b></td>
@@ -76,10 +76,11 @@
   <tr>
     <td align="center" width="33%"><h3>Machine Learning</h3></td>
     <td align="center" width="33%"><h3>Backend &amp; MLOps</h3></td>
+    <td align="center" width="33%"><h3>Mobile &amp; Tooling</h3></td>
   </tr>
   <tr>
     <td valign="top">
-      Transformer-модели для последовательностей<br>
+      Transformer &amp; TGN для последовательностей<br>
       Градиентный бустинг (CatBoost, LightGBM)<br>
       Временные ряды и прогнозирование<br>
       Объяснимый ИИ: attention maps<br>
@@ -88,9 +89,16 @@
     <td valign="top">
       FastAPI-сервисы и REST API<br>
       Docker, Nginx, CI/CD<br>
-      PostgreSQL, Redis<br>
+      PostgreSQL, Redis, SQLite WAL<br>
       Мониторинг: Prometheus<br>
       Безопасность API (IDOR / BOLA)
+    </td>
+    <td valign="top">
+      Flutter &amp; Dart (Clean Architecture)<br>
+      Локальные БД (Drift, Isar)<br>
+      GitHub Actions &amp; Release Please<br>
+      Стандарты качества (`ruff`, `mypy`)<br>
+      Obsidian-плагины (TS / Svelte)
     </td>
   </tr>
 </table>
@@ -118,7 +126,7 @@ timeline
 <div align="center">
 
 <sub><b>LANGUAGES</b></sub><br>
-<img src="https://skillicons.dev/icons?i=py,ts,js,cs,cpp,bash,html,css&theme=dark" alt="Languages" />
+<img src="https://skillicons.dev/icons?i=py,dart,ts,js,cs,cpp,bash,html,css&theme=dark" alt="Languages" />
 
 <br><br>
 
@@ -132,8 +140,8 @@ timeline
 
 <br><br>
 
-<sub><b>BACKEND &amp; WEB</b></sub><br>
-<img src="https://skillicons.dev/icons?i=fastapi,dotnet,nodejs,nginx,svelte,vite&theme=dark" alt="Backend" />
+<sub><b>BACKEND, MOBILE &amp; WEB</b></sub><br>
+<img src="https://skillicons.dev/icons?i=fastapi,flutter,dotnet,nodejs,nginx,svelte,vite&theme=dark" alt="Backend and Mobile" />
 
 <br><br>
 
@@ -164,7 +172,7 @@ timeline
 | **Объяснимость** | Attention maps показывают, какие вызовы повлияли на решение |
 | **Результат на внешнем наборе** | Accuracy `0.784` · F1 `0.870` · ROC-AUC `0.666` |
 | **Честно об ограничениях** | CatBoost-baseline даёт ROC-AUC `0.893`: гибридная модель пока не побеждает по этой метрике. Причины и план разобраны в README проекта |
-| **Стек** | Python · Deep Learning · CatBoost · CUDA |
+| **Стек** | Python · Deep Learning · CatBoost · CUDA · Apache-2.0 |
 
 ### [Semantic Gardener](https://github.com/NuIIX/obsidian-semantic-gardener)
 
@@ -179,33 +187,37 @@ timeline
 </div>
 
 <details>
-<summary><b>Другие публичные репозитории</b></summary>
+<summary><b>Другие публичные репозитории и инженерные шаблоны</b></summary>
 <br>
 
 <div align="center">
 
 | Проект | Описание | Стек |
 | :-- | :-- | :-- |
+| [lithology-classifier](https://github.com/NuIIX/lithology-classifier) | Классификация литологии горных пород по каротажным данным с помощью ML | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white) |
 | [py-cointracker](https://github.com/NuIIX/py-cointracker) | CLI-трекер криптовалют: сбор данных с coinmarketcap.com, хранение, экспорт в CSV / JSON / XML | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white) |
 | [Yeahub-Obsidian-Parser](https://github.com/NuIIX/Yeahub-Obsidian-Parser) | Разбор вопросов и подборок из Yeahub API и форматирование их для Obsidian.md | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white) |
-| [SAMSUNG-HAKATON](https://github.com/NuIIX/SAMSUNG-HAKATON) | Хакатонный проект | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white) |
-| [RedisTutorialProject](https://github.com/NuIIX/RedisTutorialProject) | Redis как кэш в ASP.NET Core MVC, примеры работы с БД и RESTful-сервисами | ![C#](https://img.shields.io/badge/-C%23-512BD4?logo=dotnet&logoColor=white) |
-| [SimpleExampleAuth](https://github.com/NuIIX/SimpleExampleAuth) | Минимальный пример системы аутентификации и авторизации | ![C#](https://img.shields.io/badge/-C%23-512BD4?logo=dotnet&logoColor=white) |
-| [ASCII_Art_Generator](https://github.com/NuIIX/ASCII_Art_Generator) | Преобразование изображения в ASCII-арт | ![C#](https://img.shields.io/badge/-C%23-512BD4?logo=dotnet&logoColor=white) |
+| [NuIIX/.github](https://github.com/NuIIX/.github) | Глобальные стандарты, переиспользуемые GitHub Actions (`pr_compliance`, `sync_labels`) и шаблоны стеков | ![GitHub Actions](https://img.shields.io/badge/-Actions-2088FF?logo=githubactions&logoColor=white) |
+| [template-python-ml](https://github.com/NuIIX/template-python-ml) | Шаблон Python ML/API-проекта (`uv`, `ruff`, `mypy --strict`, `pytest`, `gitleaks`) | ![Python](https://img.shields.io/badge/-Template-3776AB?logo=python&logoColor=white) |
+| [template-flutter-app](https://github.com/NuIIX/template-flutter-app) | Шаблон Flutter-приложения (Clean Architecture, strict lints, `release-please`) | ![Flutter](https://img.shields.io/badge/-Template-02569B?logo=flutter&logoColor=white) |
+| [template-cpp-systems](https://github.com/NuIIX/template-cpp-systems) | Шаблон C++20-проекта (CMake, Ninja, GoogleTest, `.clang-format`) | ![C++](https://img.shields.io/badge/-Template-00599C?logo=cplusplus&logoColor=white) |
+| [RedisTutorialProject](https://github.com/NuIIX/RedisTutorialProject) | *(Archived)* Redis как кэш в ASP.NET Core MVC, примеры работы с БД и RESTful-сервисами | ![C#](https://img.shields.io/badge/-C%23-512BD4?logo=dotnet&logoColor=white) |
+| [SimpleExampleAuth](https://github.com/NuIIX/SimpleExampleAuth) | *(Archived)* Минимальный пример системы аутентификации и авторизации | ![C#](https://img.shields.io/badge/-C%23-512BD4?logo=dotnet&logoColor=white) |
+| [ASCII_Art_Generator](https://github.com/NuIIX/ASCII_Art_Generator) | *(Archived)* Преобразование изображения в ASCII-арт | ![C#](https://img.shields.io/badge/-C%23-512BD4?logo=dotnet&logoColor=white) |
 
 </div>
 
 </details>
 
 <p align="center">
-  <sub>Часть проектов приватна: ML-прогнозирование, FastAPI-сервисы, Flutter-приложения. Детали по запросу.</sub>
+  <sub>Ключевые приватные R&amp;D-проекты (<code>Crucible</code>, <code>Macr</code>, <code>NeuralBOLA-TGN</code>, <code>T-QuantTFT</code>): ML-прогнозирование, AppSec/BOLA-детекция и Flutter-приложения — детали по запросу.</sub>
 </p>
 
 <h2 align="center">Open Source Contributions</h2>
 <div align="center">
-  
-  [InlitX/GymMane](https://github.com/InlitX/GymMane) — Popular offline-first workout & nutrition tracker (Flutter / Dart / SQLite)
-  
+
+  [InlitX/GymMane](https://github.com/InlitX/GymMane) — Popular offline-first workout &amp; nutrition tracker (Flutter / Dart / SQLite)
+
 </div>
 
 <a id="analytics"></a>
